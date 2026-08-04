@@ -1,0 +1,27 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.save
+
+# PHP temp / cache
+*.log
+*.cache
+/cache/
+
+# Sensitive config
+config.php
+inc/config.php
+
+# Compressed/backup files
+*.zip
+*.rar
+*.tar.gz
+*.bak
+*.backup
