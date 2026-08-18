@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   
 	<head>
@@ -7,9 +7,11 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 		
-		<title>SmartIQ Eductional Services &mdash; Home</title>
+		<title>SmartIQ Educational Services &mdash; Home</title>
 		<!-- Favicon icons -->
-		<link href="images/favicon.png" rel="shortcut icon">
+		<link rel="icon" type="image/png" href="images/favicon.png?v=2">
+		<link rel="shortcut icon" type="image/png" href="images/favicon.png?v=2">
+		<link rel="apple-touch-icon" href="images/favicon.png?v=2">
 		<!-- All CSS -->
 		<link rel="stylesheet" href="css/bootstrap.min.css">
 		<link rel="stylesheet" href="css/themify-icons.css">
@@ -216,7 +218,7 @@
 						  
 							<div class="post-content">
 								<h3><a href="prajalp.php">Prajalp Language Lab</a></h3>
-								<p>English has become very important in today’s world due to its International importance. So that we help through our Language Lab by providing an Effective Spoken English training for children.</p>
+								<p>English has become very important in todayâ€™s world due to its International importance. So that we help through our Language Lab by providing an Effective Spoken English training for children.</p>
 								
 								<div class="enroll">
 									<div class="course-meta text-right">
@@ -250,7 +252,7 @@
 						  
 							<div class="post-content">
 								<h3><a href="smart-bot.php">Smart BOT</a></h3>
-								<p>Smart BOT provides a tech solution to the schools where students will be technocrats without deviating from their curriculum. It’s a unique curriculum to teach kids the 21st century skills..</p>
+								<p>Smart BOT provides a tech solution to the schools where students will be technocrats without deviating from their curriculum. Itâ€™s a unique curriculum to teach kids the 21st century skills..</p>
 								
 								<div class="enroll">
 									<div class="course-meta text-right">
@@ -285,7 +287,7 @@
 							</figure>
 							
 							<div class="course-content" style="padding-bottom: 46px;">
-								<h4>Digital Content – Karnataka State | CBSE | ICSE</h4>
+								<h4>Digital Content â€“ Karnataka State | CBSE | ICSE</h4>
 								<p>Detailed and Syllabus Based E-Learning Content for All Classes. Fully Syllabus Based From Kindergarten to Class Twelfth Standard (K12). Covers Karnataka State Board | CBSE | ICSE | PUC.</p>
 								
 								<div class="enroll">
@@ -513,7 +515,7 @@
 
 			<div class="foo-btm">
 				<div class="container">
-					<p class="copyright">© 2021 <span style="color:#90488a;font-weight:600;">SMARTIQ EDUCATIONAL SERVICES PVT. LTD</span>. All Rights Reserved.</p>
+					<p class="copyright">Â© 2026 <span style="color:#90488a;font-weight:600;">SMARTIQ EDUCATIONAL SERVICES PVT. LTD</span>. All Rights Reserved.</p>
 				</div>
 			</div>
 		 
@@ -525,7 +527,7 @@
 		<script src="js/jquery-ui.min.js"></script>
 		<script src="js/bootstrap.min.js"></script>
 		<script src="js/owl.carousel.min.js"></script>
-		<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCxYLtelXg0PGjeTiFDtlN7nrH_47buDWo"></script>
+		
 		<script src="js/scripts.js"></script>
 	</body>
 

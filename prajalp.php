@@ -7,10 +7,12 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-		<title>Prajalp Language Lab &mdash; SmartIQ Eductional Services</title>
+		<title>Prajalp Language Lab &mdash; SmartIQ Educational Services</title>
 	
 		<!-- Favicon icons -->
-		<link href="images/favicon.png" rel="shortcut icon">
+		<link rel="icon" type="image/png" href="images/favicon.png?v=2">
+		<link rel="shortcut icon" type="image/png" href="images/favicon.png?v=2">
+		<link rel="apple-touch-icon" href="images/favicon.png?v=2">
 
 		<!-- All CSS -->
 		<link rel="stylesheet" href="css/bootstrap.min.css">
@@ -157,7 +159,7 @@
 
 			<div class="foo-btm">
 				<div class="container">
-					<p class="copyright">© 2021 <span style="color:#90488a;font-weight:600;">SMARTIQ EDUCATIONAL SERVICES PVT. LTD</span>. All Rights Reserved.</p>
+					<p class="copyright">© 2026 <span style="color:#90488a;font-weight:600;">SMARTIQ EDUCATIONAL SERVICES PVT. LTD</span>. All Rights Reserved.</p>
 				</div>
 			</div>
 		 
