@@ -165,10 +165,10 @@
                 <div class="course-block col-lg-4 col-md-6 col-sm-12">
 					<div class="inner-box wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
 						<div class="image">
-							<a href="resources.html"><img src="images/digital.png" alt="" /></a>
+							<a href="resources.php"><img src="images/digital.png" alt="" /></a>
 						</div>
 						<div class="lower-content">
-							<h4><a href="resources.html">Smartan Digital Content for DSERT</a></h4>
+							<h4><a href="resources.php">Smartan Digital Content for DSERT</a></h4>
 							<div class="uni-name">Available in</div>
                             <p>kannada Medium</p>
                             <p>English Medium</p>
@@ -198,10 +198,10 @@
                 <div class="course-block col-lg-4 col-md-6 col-sm-12">
 					<div class="inner-box wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
 						<div class="image">
-							<a href="resources.html"><img src="images/online.png" alt="" /></a>
+							<a href="resources.php"><img src="images/online.png" alt="" /></a>
 						</div>
 						<div class="lower-content">
-							<h4><a href="resources.html">Smartan Digital Content for DSERT</a></h4>
+							<h4><a href="resources.php">Smartan Digital Content for DSERT</a></h4>
 							<div class="uni-name">Available in</div>
                             <p>kannada Medium</p>
                             <p>English Medium</p>
@@ -231,10 +231,10 @@
                 <div class="course-block col-lg-4 col-md-6 col-sm-12">
 					<div class="inner-box wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
 						<div class="image">
-							<a href="resources.html"><img src="images/schools.png" alt="" /></a>
+							<a href="resources.php"><img src="images/schools.png" alt="" /></a>
 						</div>
 						<div class="lower-content">
-							<h4><a href="resources.html">Smartan Digital Content for DSERT</a></h4>
+							<h4><a href="resources.php">Smartan Digital Content for DSERT</a></h4>
 							<div class="uni-name">Available in</div>
                             <p>kannada Medium</p>
                             <p>English Medium</p>
@@ -264,10 +264,10 @@
                 <div class="course-block col-lg-4 col-md-6 col-sm-12">
 					<div class="inner-box wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
 						<div class="image">
-							<a href="resources.html"><img src="images/ncert.png" alt="" /></a>
+							<a href="resources.php"><img src="images/ncert.png" alt="" /></a>
 						</div>
 						<div class="lower-content">
-							<h4><a href="resources.html">Smartan digital content for NCERT</a></h4>
+							<h4><a href="resources.php">Smartan digital content for NCERT</a></h4>
 							<div class="uni-name">Available For</div>
                             <p>CBSE</p>
                             <p>ICSE</p>
@@ -296,10 +296,10 @@
                 <div class="course-block col-lg-4 col-md-6 col-sm-12">
 					<div class="inner-box wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
 						<div class="image">
-							<a href="resources.html"><img src="images/onl2.png" alt="" /></a>
+							<a href="resources.php"><img src="images/onl2.png" alt="" /></a>
 						</div>
 						<div class="lower-content">
-							<h4><a href="resources.html">Smartan digital content for NCERT</a></h4>
+							<h4><a href="resources.php">Smartan digital content for NCERT</a></h4>
 							<div class="uni-name">Available For</div>
                             <p>CBSE</p>
                             <p>ICSE</p>
@@ -328,10 +328,10 @@
                 <div class="course-block col-lg-4 col-md-6 col-sm-12">
 					<div class="inner-box wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
 						<div class="image">
-							<a href="resources.html"><img src="images/sc3.png" alt="" /></a>
+							<a href="resources.php"><img src="images/sc3.png" alt="" /></a>
 						</div>
 						<div class="lower-content">
-							<h4><a href="resources.html">Smartan digital content for NCERT</a></h4>
+							<h4><a href="resources.php">Smartan digital content for NCERT</a></h4>
 							<div class="uni-name">Available For</div>
                             <p>CBSE</p>
                             <p>ICSE</p>
@@ -421,7 +421,7 @@
 									<li>
 										<i class="fa fa-phone-alt"></i> 
 										<a href="tel:+919353763876">(+91) 93537 63876</a><br>
-										<a href="+919398154989">(+91) 93981 54989</a>
+										<a href="tel:+919398154989">(+91) 93981 54989</a>
 									</li>
 									
 									<li>

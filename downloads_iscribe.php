@@ -356,7 +356,7 @@
 								<h4 class="widget-title">Explore Services</h4>
 								<ul>
 									<li><i class="fa fa-angle-double-right"></i><a href="digital-content.php">Digital Content</a></li>
-									<li><i class="fa fa-angle-double-right"></i><a href="Smart IQ-meet.php">Smart IQ Meet</a></li>
+									<li><i class="fa fa-angle-double-right"></i><a href="smartiq-meet.php">Smart IQ Meet</a></li>
 									<li><i class="fa fa-angle-double-right"></i><a href="smart-pro.php">Smart Pro</a></li>
 									<li><i class="fa fa-angle-double-right"></i><a href="lms.php">Learning Management System (LMS)</a></li>
 									<li><i class="fa fa-angle-double-right"></i><a href="code-stem.php">Code Stem</a></li>
@@ -380,12 +380,12 @@
 									<li>
 										<i class="fa fa-phone-alt"></i>
 										<a href="tel:+919353763876">(+91) 93537 63876</a><br>
-										<a href="+919398154989">(+91) 93981 54989</a>
+										<a href="tel:+919398154989">(+91) 93981 54989</a>
 									</li>
 
 									<li>
 										<i class="fa fa-envelope"></i>
-										<a href="mailto:info@Smart IQedutech.com">info@Smart IQedutech.com</a>
+										<a href="mailto:info@smartiqedutech.com">info@Smart IQedutech.com</a>
 									</li>
 								</ul>
 							</div>

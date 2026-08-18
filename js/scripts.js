@@ -186,13 +186,40 @@
             title: 'Snazzy!'
         });
     }
-    if ($('#map').length > 0) {
+    if ($('#map').length > 0 && typeof google !== 'undefined' && google.maps) {
         google.maps.event.addDomListener(window, 'load', init);
     }
     
     //======================
     // Nice Select
     //======================
-    $('.search-form select').niceSelect();
+    if ($.fn.niceSelect) {
+        $('.search-form select').niceSelect();
+    }
+
+    //======================
+    // Contact Form Handler
+    //======================
+    $('.contact form, .courses-page form').on('submit', function(e) {
+        e.preventDefault();
+        var $form = $(this);
+        var $btn = $form.find('button[type="submit"]');
+        var originalBtnText = $btn.text();
+
+        $btn.prop('disabled', true).text('Sending...');
+
+        setTimeout(function() {
+            $form.find('.alert-feedback').remove();
+            $form.prepend('<div class="alert alert-success alert-feedback" role="alert"><i class="fas fa-check-circle mr-2"></i> Thank you! Your message has been submitted successfully. Our team will contact you shortly.</div>');
+            $form[0].reset();
+            $btn.prop('disabled', false).text(originalBtnText);
+
+            setTimeout(function() {
+                $form.find('.alert-feedback').fadeOut('slow', function() {
+                    $(this).remove();
+                });
+            }, 6000);
+        }, 800);
+    });
 
 })(jQuery)

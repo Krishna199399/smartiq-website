@@ -25,6 +25,7 @@
 								<li><a href="prajalp.php">Prajalp Language Lab</a></li>
 								<li><a href="digital-library.php">Digital Library</a></li>
 								<li><a href="smart-bot.php">Smart BOT</a></li>
+								<li><a href="mdm.php">MDM (Mobile Device Management)</a></li>
 							</ul>
 						</li>
 						<li>
@@ -42,14 +43,6 @@
 						<li>
 							<a href="gallery.php">Gallery</a>
 						</li>
-						<!--<li class="has-menu-child">
-							<a href="javascript:void(0);">Downloads</a>
-							<ul class="sub-menu">
-								<li><a href="downloads_a4.php">Downloads SmartIQ iScribe A4 </a></li>
-								<li><a href="smartiq-meet.php">Downloads SmartIQ iScribe A5  </a></li>
-								<li><a href="smart-pro.php">Downloads SmartIQ MAC Book</a></li>
-							</ul>
-						</li>-->
 						<li>
 							<a href="demo.php">Demo</a>
 						</li>
