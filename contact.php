@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
   
 	<head>
@@ -30,9 +30,9 @@
 			<div id="status"></div>
 		</div>
 		
-		<!-- Header strat -->
-				<?php require_once("inc/header.php");?>
-		<!-- Header strat -->
+		<!-- Header start -->
+		<?php require_once("inc/header.php");?>
+		<!-- Header end -->
 
 		<!-- Page feature start -->
 		<section class="page-feature">
@@ -62,29 +62,36 @@
 				
 				<div class="row">
 					<div class="col-md-8">            
-						<form action="#">
+						<form id="contactForm" action="send_mail.php" method="POST">
+							<div id="contact-alert"></div>
+							
+							<!-- Honeypot protection for spambots -->
+							<input type="text" name="hp_check" style="display:none !important;" tabindex="-1" autocomplete="off">
+
 							<div class="row">
 								<div class="form-group col-sm-6">
-									<input type="text" class="form-control" id="f_name" placeholder="First Name *" required>
+									<input type="text" class="form-control" name="f_name" id="f_name" placeholder="First Name *" required>
 								</div>
 								
 								<div class="form-group col-sm-6">
-									<input type="text" class="form-control" id="l_name" placeholder="Last Name *" required>
+									<input type="text" class="form-control" name="l_name" id="l_name" placeholder="Last Name *" required>
 								</div>
 								
 								<div class="form-group col-sm-6">
-									<input type="email" class="form-control" id="email" placeholder="Email *" required>
+									<input type="email" class="form-control" name="email" id="email" placeholder="Email *" required>
 								</div>
 								
 								<div class="form-group col-sm-6">
-									<input type="text" class="form-control" id="phone" placeholder="Mobile *" required>
+									<input type="tel" class="form-control" name="phone" id="phone" placeholder="Mobile *" required>
 								</div>
 							</div>    
 							
 							<div class="form-group">
-								<textarea name="message" class="form-control" id="message" placeholder="Your Message" required=""></textarea>
+								<textarea name="message" class="form-control" id="message" placeholder="Your Message *" rows="5" required></textarea>
 							</div>              
-							<button type="submit" class="btn btn-default">send message</button>
+							<button type="submit" id="submitBtn" class="btn btn-default">
+								<span class="btn-text">send message</span>
+							</button>
 						</form>
 					</div>
 				  
@@ -116,7 +123,7 @@
 		</section>
 		<!-- Contact section end -->
 
-		<!-- Footer strat -->
+		<!-- Footer start -->
 		<footer class="footer">
 			<div class="foo-top">
 				<div class="container">
@@ -189,7 +196,7 @@
 
 			<div class="foo-btm">
 				<div class="container">
-					<p class="copyright">Â© 2026 <span style="color:#90488a;font-weight:600;">SMARTIQ EDUCATIONAL SERVICES PVT. LTD</span>. All Rights Reserved.</p>
+					<p class="copyright">&copy; <?php echo date('Y'); ?> <span style="color:#90488a;font-weight:600;">SMARTIQ EDUCATIONAL SERVICES PVT. LTD</span>. All Rights Reserved.</p>
 				</div>
 			</div>
 		 

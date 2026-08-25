@@ -1,4 +1,4 @@
-﻿(function($) {
+(function($) {
     'use strict';
 
     //======================
@@ -112,26 +112,71 @@
     //======================
     // Contact Form Handler
     //======================
-    $('.contact form, .courses-page form, #contact-form').on('submit', function(e) {
+    $('#contactForm, .contact form').on('submit', function(e) {
         e.preventDefault();
         var $form = $(this);
         var $btn = $form.find('button[type="submit"]');
-        var originalBtnText = $btn.text();
+        var originalBtnHtml = $btn.html();
+        var actionUrl = $form.attr('action') || 'send_mail.php';
 
-        $btn.prop('disabled', true).text('Sending...');
+        // Clear previous alerts
+        $form.find('.alert-feedback').remove();
+        $('#contact-alert').empty();
 
-        setTimeout(function() {
-            $form.find('.alert-feedback, #contact-alert').remove();
-            $form.prepend('<div class="alert alert-success alert-feedback" role="alert" style="margin-top:15px;"><i class="fas fa-check-circle mr-2"></i> Thank you! Your message has been received. Our team will contact you shortly.</div>');
-            $form[0].reset();
-            $btn.prop('disabled', false).text(originalBtnText);
+        // Show loading state
+        $btn.prop('disabled', true).html('<i class="fas fa-spinner fa-spin mr-2"></i> Sending...');
 
-            setTimeout(function() {
-                $form.find('.alert-feedback').fadeOut('slow', function() {
-                    $(this).remove();
-                });
-            }, 6000);
-        }, 600);
+        $.ajax({
+            url: actionUrl,
+            type: 'POST',
+            data: $form.serialize(),
+            dataType: 'json'
+        })
+        .done(function(response) {
+            if (response && response.status === 'success') {
+                var successHtml = '<div class="alert alert-success alert-feedback" role="alert" style="margin-bottom:20px;"><i class="fas fa-check-circle mr-2"></i> ' + response.message + '</div>';
+                
+                if ($('#contact-alert').length > 0) {
+                    $('#contact-alert').html(successHtml);
+                } else {
+                    $form.prepend(successHtml);
+                }
+                
+                $form[0].reset();
+
+                // Auto hide message after 8 seconds
+                setTimeout(function() {
+                    $('.alert-feedback').fadeOut('slow', function() {
+                        $(this).remove();
+                    });
+                }, 8000);
+            } else {
+                var errMsg = (response && response.message) ? response.message : 'An error occurred while sending your message. Please try again.';
+                var errHtml = '<div class="alert alert-danger alert-feedback" role="alert" style="margin-bottom:20px;"><i class="fas fa-exclamation-triangle mr-2"></i> ' + errMsg + '</div>';
+                
+                if ($('#contact-alert').length > 0) {
+                    $('#contact-alert').html(errHtml);
+                } else {
+                    $form.prepend(errHtml);
+                }
+            }
+        })
+        .fail(function(xhr) {
+            var errMsg = 'Unable to send message at the moment. Please reach out to us at info@smartiqedutech.com or call (+91) 93537 63876.';
+            if (xhr.responseJSON && xhr.responseJSON.message) {
+                errMsg = xhr.responseJSON.message;
+            }
+            var errHtml = '<div class="alert alert-danger alert-feedback" role="alert" style="margin-bottom:20px;"><i class="fas fa-exclamation-triangle mr-2"></i> ' + errMsg + '</div>';
+            
+            if ($('#contact-alert').length > 0) {
+                $('#contact-alert').html(errHtml);
+            } else {
+                $form.prepend(errHtml);
+            }
+        })
+        .always(function() {
+            $btn.prop('disabled', false).html(originalBtnHtml);
+        });
     });
 
 })(jQuery);
